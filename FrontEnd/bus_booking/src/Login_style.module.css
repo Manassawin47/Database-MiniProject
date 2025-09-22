@@ -1,0 +1,73 @@
+.Page  {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: white;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+form.Form_Login {
+  background: whitesmoke;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  width: 300px;
+  text-align: center;
+  color: #000;
+  box-sizing: border-box; /* เพิ่มตรงนี้ให้ padding ไม่ดันเนื้อหา */
+}
+
+/* input */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border-color 0.2s;
+  border-radius: 5px;
+  box-sizing: border-box; /* ป้องกันล้น */
+}
+
+/* focus style */
+input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 3px #6366f1;
+}
+
+.input-password{
+  width: 100%;
+  position: relative;
+}
+
+.input-password input{
+  padding-right: 45px;
+}
+
+.input-password ion-icon{
+  position: absolute;
+  top: 50%;
+  right: 16px;
+  transform: translateY(-50%);
+}
+
+/* ปุ่ม Sign in */
+button.buttonsignin {
+  margin-top: 10px;
+  width: 100%;
+  padding: 12px;
+  background: white;
+  color: black;
+  border: 1px solid #000;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+ /* Hover effect  */
+button.buttonsignin:hover {
+  background: #f0f0f0;
+} 
